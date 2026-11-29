@@ -405,13 +405,13 @@
         "Aggressive": true
     },
     {
-        "name": "GOODBYEADS",
-        "url": "https://raw.githubusercontent.com/8680/GOODBYEADS/master/data/rules/dns.txt",
+        "name": "217Heidai's AdBlock DNS Filters",
+        "url": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdnslite.txt",
         "format": "adbp",
         "type": "ads",
         "outputfile": "goodbyeads.list",
-        "moreinformation": "https://github.com/8680/GOODBYEADS/",
-        "description": "一个强力去广告规则集合，合并优质上游规则并去重整理。本规则已包含 CJX、AWAvenue、OISD、AdGuard、EasyPrivacy 无需重复订阅。",
+        "moreinformation": "https://github.com/217heidai/adblockfilters",
+        "description": "217Heidai 的去广告合并规则。本规则已包含 CJX、AWAvenue、OISD、AdGuard、EasyList、StevenBlack 无需重复订阅。",
         "license-identifier": "MIT",
         "Aggressive": true
     }
