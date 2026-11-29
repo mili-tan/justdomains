@@ -154,27 +154,6 @@
         "Aggressive": true
     },
     {
-        "name": "Blackmatrix7's Advertising Rules",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/AdGuard/Advertising/Advertising.txt",
-        "format": "adbp",
-        "type": "ads",
-        "outputfile": "bm7.list",
-        "moreinformation": "https://github.com/blackmatrix7/ios_rule_script",
-        "description": "由 Blackmatrix7 创建的规则及脚本。",
-        "license-identifier": "GPL2",
-        "Aggressive": true
-    },
-    {
-        "name": "Blackmatrix7's Advertising Rules Lite",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/AdGuard/AdvertisingLite/AdvertisingLite.txt",
-        "format": "adbp",
-        "type": "ads",
-        "outputfile": "bm7l.list",
-        "moreinformation": "https://github.com/blackmatrix7/ios_rule_script",
-        "description": "由 Blackmatrix7 创建的规则及脚本，简化版。",
-        "license-identifier": "GPL2"
-    },
-    {
         "name": "1Hosts Lite",
         "url": "https://o0.pages.dev/Lite/adblock.txt",
         "format": "adbp",
