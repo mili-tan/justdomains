@@ -412,7 +412,7 @@
         "outputfile": "goodbyeads.list",
         "moreinformation": "https://github.com/217heidai/adblockfilters",
         "description": "217Heidai 的去广告合并规则。本规则已包含 CJX、AWAvenue、OISD、AdGuard、EasyList、StevenBlack 无需重复订阅。",
-        "license-identifier": "MIT",
+        "license-identifier": "GPL3",
         "Aggressive": true
     }
 ]
