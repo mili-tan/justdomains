@@ -28,8 +28,8 @@
         "type": "ads",
         "outputfile": "adrules.list",
         "moreinformation": "https://github.com/Cats-Team/AdRules",
-        "description": "用于阻止中文地区广告的列表。本规则已包含 AdGuard Filter 无需重复订阅。",
-        "license-identifier": "WTFPL"
+        "description": "用于阻止中文地区广告的列表。本规则已包含 AdGuard Filter、EasyList 无需重复订阅。",
+        "license-identifier": "0BSD"
     },
     {
         "name": "AdGuard DNS Filter",
@@ -406,7 +406,7 @@
     },
     {
         "name": "217Heidai's AdBlock DNS Filters",
-        "url": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdnslite.txt",
+        "url": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdns.txt",
         "format": "adbp",
         "type": "ads",
         "outputfile": "goodbyeads.list",
