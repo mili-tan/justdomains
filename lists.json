@@ -218,7 +218,7 @@
     },
     {
         "name": "Search Filter",
-        "url": "https://dns-mili-tan.koyeb.app/tohosts/raw.githubusercontent.com/nextdns/no-safesearch/refs/heads/main/domains",
+        "url": "https://dns-mili-tan.koyeb.app/tohosts/raw.githubusercontent.com/tkowpt/no-safesearch/refs/heads/main/domains",
         "format": "hosts",
         "type": "functional",
         "outputfile": "nosafesearch.list",
@@ -229,7 +229,7 @@
     },
     {
         "name": "NextDNS Native Tracking Filter",
-        "url": "https://dns-mili-tan.koyeb.app/filestohosts/alexa,apple,huawei,roku,samsung,sonos,windows,xiaomi/raw.githubusercontent.com/nextdns/native-tracking-domains/refs/heads/main/domains",
+        "url": "https://dns-mili-tan.koyeb.app/filestohosts/alexa,apple,huawei,roku,samsung,sonos,windows,xiaomi/raw.githubusercontent.com/SpencerIsGiddy/native-tracking-domains/refs/heads/main/domains",
         "format": "hosts",
         "type": "privacy",
         "outputfile": "nativetracking.list",
